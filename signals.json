@@ -40,7 +40,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2026-12-09T00:55:07.670326"
+      "timestamp": "2026-12-09T02:49:40.597863"
     },
     {
       "ticker": "AMZN",
@@ -70,7 +70,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2026-12-09T00:55:07.817293"
+      "timestamp": "2026-12-09T02:49:40.732762"
     },
     {
       "ticker": "ANET",
@@ -100,7 +100,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2026-12-09T00:55:07.963826"
+      "timestamp": "2026-12-09T02:49:40.859797"
     },
     {
       "ticker": "GOOG",
@@ -110,8 +110,8 @@
       "composite_score": -0.058,
       "current_price": 280.06,
       "daily_change": -1.38,
-      "buy_range": "$263.23 - $274.45",
-      "sell_range": "$285.67 - $302.5",
+      "buy_range": "$263.22 - $274.45",
+      "sell_range": "$285.67 - $302.51",
       "support": 260.49,
       "resistance": 301.38,
       "indicators": {
@@ -119,7 +119,7 @@
         "macd_hist": 2.2201,
         "bb_position": 44.2,
         "vs_sma50": -8.45,
-        "volume_ratio": 0.74,
+        "volume_ratio": 0.79,
         "stoch_k": 52.3
       },
       "individual_scores": {
@@ -130,7 +130,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2026-12-09T00:55:08.172291"
+      "timestamp": "2026-12-09T02:49:40.976449"
     },
     {
       "ticker": "GOOGL",
@@ -149,7 +149,7 @@
         "macd_hist": 2.4414,
         "bb_position": 48.7,
         "vs_sma50": -7.86,
-        "volume_ratio": 0.82,
+        "volume_ratio": 0.9,
         "stoch_k": 56.6
       },
       "individual_scores": {
@@ -160,7 +160,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2026-12-09T00:55:08.318430"
+      "timestamp": "2026-12-09T02:49:41.095946"
     },
     {
       "ticker": "IONQ",
@@ -171,7 +171,7 @@
       "current_price": 31.05,
       "daily_change": -0.51,
       "buy_range": "$26.4 - $29.5",
-      "sell_range": "$32.6 - $37.25",
+      "sell_range": "$32.6 - $37.26",
       "support": 20.28,
       "resistance": 36.22,
       "indicators": {
@@ -190,7 +190,7 @@
         "volume": 0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2026-12-09T00:55:08.490726"
+      "timestamp": "2026-12-09T02:49:41.202216"
     },
     {
       "ticker": "META",
@@ -220,7 +220,7 @@
         "volume": 0.1,
         "stochastic": -0.5
       },
-      "timestamp": "2026-12-09T00:55:08.671767"
+      "timestamp": "2026-12-09T02:49:41.312247"
     },
     {
       "ticker": "MU",
@@ -239,7 +239,7 @@
         "macd_hist": 10.0302,
         "bb_position": 33.2,
         "vs_sma50": -20.76,
-        "volume_ratio": 0.69,
+        "volume_ratio": 0.7,
         "stoch_k": 51.6
       },
       "individual_scores": {
@@ -250,7 +250,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2026-12-09T00:55:08.863457"
+      "timestamp": "2026-12-09T02:49:41.465278"
     },
     {
       "ticker": "NET",
@@ -269,7 +269,7 @@
         "macd_hist": 9.8047,
         "bb_position": 93.9,
         "vs_sma50": 18.58,
-        "volume_ratio": 1.06,
+        "volume_ratio": 1.09,
         "stoch_k": 89.5
       },
       "individual_scores": {
@@ -280,7 +280,7 @@
         "volume": 0.1,
         "stochastic": -0.5
       },
-      "timestamp": "2026-12-09T00:55:09.028608"
+      "timestamp": "2026-12-09T02:49:41.581680"
     },
     {
       "ticker": "NVDA",
@@ -310,7 +310,7 @@
         "volume": -0.1,
         "stochastic": 0.5
       },
-      "timestamp": "2026-12-09T00:55:09.194281"
+      "timestamp": "2026-12-09T02:49:41.718023"
     },
     {
       "ticker": "PLTR",
@@ -321,9 +321,9 @@
       "current_price": 184.42,
       "daily_change": 3.86,
       "buy_range": "$170.67 - $179.84",
-      "sell_range": "$189.0 - $202.75",
+      "sell_range": "$189.0 - $202.76",
       "support": 142.28,
-      "resistance": 187.0,
+      "resistance": 187.02,
       "indicators": {
         "rsi": 68.7,
         "macd_hist": 3.1868,
@@ -340,7 +340,7 @@
         "volume": -0.1,
         "stochastic": -0.5
       },
-      "timestamp": "2026-12-09T00:55:09.371245"
+      "timestamp": "2026-12-09T02:49:41.823885"
     },
     {
       "ticker": "RGTI",
@@ -370,7 +370,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2026-12-09T00:55:09.523289"
+      "timestamp": "2026-12-09T02:49:41.956042"
     },
     {
       "ticker": "SMCI",
@@ -389,7 +389,7 @@
         "macd_hist": 0.3036,
         "bb_position": 20.3,
         "vs_sma50": -29.09,
-        "volume_ratio": 1.15,
+        "volume_ratio": 1.16,
         "stoch_k": 26.4
       },
       "individual_scores": {
@@ -400,7 +400,7 @@
         "volume": 0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2026-12-09T00:55:09.662075"
+      "timestamp": "2026-12-09T02:49:42.068248"
     },
     {
       "ticker": "SNOW",
@@ -430,7 +430,7 @@
         "volume": 0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2026-12-09T00:55:09.801024"
+      "timestamp": "2026-12-09T02:49:42.175378"
     },
     {
       "ticker": "STX",
@@ -460,7 +460,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2026-12-09T00:55:10.012836"
+      "timestamp": "2026-12-09T02:49:42.321509"
     },
     {
       "ticker": "SYM",
@@ -490,7 +490,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2026-12-09T00:55:10.158693"
+      "timestamp": "2026-12-09T02:49:42.425901"
     },
     {
       "ticker": "TSLA",
@@ -509,7 +509,7 @@
         "macd_hist": -2.162,
         "bb_position": 20.0,
         "vs_sma50": -4.61,
-        "volume_ratio": 1.18,
+        "volume_ratio": 1.2,
         "stoch_k": 23.6
       },
       "individual_scores": {
@@ -520,7 +520,7 @@
         "volume": 0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2026-12-09T00:55:10.321792"
+      "timestamp": "2026-12-09T02:49:42.542575"
     },
     {
       "ticker": "WDC",
@@ -550,7 +550,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2026-12-09T00:55:10.497564"
+      "timestamp": "2026-12-09T02:49:42.679790"
     },
     {
       "ticker": "COIN",
@@ -580,7 +580,7 @@
         "volume": -0.1,
         "stochastic": 0.2
       },
-      "timestamp": "2026-12-09T00:55:10.632442"
+      "timestamp": "2026-12-09T02:49:42.790604"
     },
     {
       "ticker": "HOOD",
@@ -610,7 +610,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2026-12-09T00:55:10.810799"
+      "timestamp": "2026-12-09T02:49:42.895667"
     },
     {
       "ticker": "ISRG",
@@ -640,7 +640,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2026-12-09T00:55:10.958981"
+      "timestamp": "2026-12-09T02:49:43.002755"
     },
     {
       "ticker": "SOFI",
@@ -670,7 +670,7 @@
         "volume": 0.3,
         "stochastic": 0.2
       },
-      "timestamp": "2026-12-09T00:55:11.105673"
+      "timestamp": "2026-12-09T02:49:43.104066"
     },
     {
       "ticker": "BEAM",
@@ -700,7 +700,7 @@
         "volume": -0.1,
         "stochastic": -0.5
       },
-      "timestamp": "2026-12-09T00:55:11.247684"
+      "timestamp": "2026-12-09T02:49:43.214351"
     },
     {
       "ticker": "CRSP",
@@ -719,7 +719,7 @@
         "macd_hist": 0.7623,
         "bb_position": 69.4,
         "vs_sma50": -6.12,
-        "volume_ratio": 0.44,
+        "volume_ratio": 0.45,
         "stoch_k": 74.6
       },
       "individual_scores": {
@@ -730,7 +730,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2026-12-09T00:55:11.427967"
+      "timestamp": "2026-12-09T02:49:43.320343"
     },
     {
       "ticker": "DNA",
@@ -760,7 +760,7 @@
         "volume": -0.1,
         "stochastic": 0.2
       },
-      "timestamp": "2026-12-09T00:55:11.564604"
+      "timestamp": "2026-12-09T02:49:43.439165"
     },
     {
       "ticker": "RXRX",
@@ -790,7 +790,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2026-12-09T00:55:11.723285"
+      "timestamp": "2026-12-09T02:49:43.579370"
     },
     {
       "ticker": "ASTS",
@@ -800,7 +800,7 @@
       "composite_score": -0.058,
       "current_price": 27.18,
       "daily_change": 1.08,
-      "buy_range": "$23.02 - $25.79",
+      "buy_range": "$23.01 - $25.79",
       "sell_range": "$28.57 - $32.73",
       "support": 22.5,
       "resistance": 36.91,
@@ -820,14 +820,14 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2026-12-09T00:55:11.859796"
+      "timestamp": "2026-12-09T02:49:43.684616"
     },
     {
       "ticker": "IRDM",
       "sector": "Space",
       "signal": "HOLD",
-      "confidence": 38,
-      "composite_score": 0.186,
+      "confidence": 39,
+      "composite_score": 0.194,
       "current_price": 46.06,
       "daily_change": 1.61,
       "buy_range": "$44.11 - $45.41",
@@ -839,7 +839,7 @@
         "macd_hist": 0.2833,
         "bb_position": 69.9,
         "vs_sma50": 1.43,
-        "volume_ratio": 0.87,
+        "volume_ratio": 1.12,
         "stoch_k": 86.8
       },
       "individual_scores": {
@@ -847,10 +847,10 @@
         "macd": 1.0,
         "bollinger": 0.0,
         "ma": 1.0,
-        "volume": -0.1,
+        "volume": 0.1,
         "stochastic": -0.5
       },
-      "timestamp": "2026-12-09T00:55:11.995863"
+      "timestamp": "2026-12-09T02:49:43.810314"
     },
     {
       "ticker": "RKLB",
@@ -869,7 +869,7 @@
         "macd_hist": 0.8079,
         "bb_position": 57.2,
         "vs_sma50": -1.66,
-        "volume_ratio": 0.74,
+        "volume_ratio": 0.75,
         "stoch_k": 77.7
       },
       "individual_scores": {
@@ -880,7 +880,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2026-12-09T00:55:12.143486"
+      "timestamp": "2026-12-09T02:49:43.914121"
     },
     {
       "ticker": "ENPH",
@@ -899,7 +899,7 @@
         "macd_hist": 0.1933,
         "bb_position": 27.9,
         "vs_sma50": -25.06,
-        "volume_ratio": 0.7,
+        "volume_ratio": 0.71,
         "stoch_k": 35.4
       },
       "individual_scores": {
@@ -910,7 +910,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2026-12-09T00:55:12.283641"
+      "timestamp": "2026-12-09T02:49:44.029780"
     },
     {
       "ticker": "FSLR",
@@ -940,7 +940,7 @@
         "volume": 0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2026-12-09T00:55:12.428380"
+      "timestamp": "2026-12-09T02:49:44.155026"
     },
     {
       "ticker": "QS",
@@ -970,7 +970,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2026-12-09T00:55:12.564419"
+      "timestamp": "2026-12-09T02:49:44.260427"
     },
     {
       "ticker": "LEU",
@@ -980,8 +980,8 @@
       "composite_score": -0.166,
       "current_price": 76.99,
       "daily_change": 3.22,
-      "buy_range": "$65.61 - $73.2",
-      "sell_range": "$80.78 - $92.17",
+      "buy_range": "$65.55 - $73.18",
+      "sell_range": "$80.8 - $92.25",
       "support": 71.28,
       "resistance": 117.14,
       "indicators": {
@@ -1000,7 +1000,7 @@
         "volume": 0.3,
         "stochastic": 0.2
       },
-      "timestamp": "2026-12-09T00:55:12.719525"
+      "timestamp": "2026-12-09T02:49:44.376957"
     }
   ],
   "summary": {
@@ -1044,7 +1044,7 @@
     "sell": [],
     "strong_sell": []
   },
-  "generated_at": "2026-12-09T00:55:07.511526",
+  "generated_at": "2026-12-09T02:49:40.489759",
   "options": [
     {
       "ticker": "AMD",
@@ -1158,8 +1158,8 @@
       "ticker": "GOOG",
       "current_price": 280.06,
       "signal": "HOLD",
-      "target_price": 302.5,
-      "recommendation": "$300.0 CALL exp 2027-06-17 \u2192 Target $302.50",
+      "target_price": 302.51,
+      "recommendation": "$300.0 CALL exp 2027-06-17 \u2192 Target $302.51",
       "options": [
         {
           "strike": 300.0,
@@ -1176,8 +1176,8 @@
           "moneyness": -7.1,
           "moneyness_label": "OTM",
           "break_even": 325.93,
-          "target_price": 302.5,
-          "return_at_target": -90.4,
+          "target_price": 302.51,
+          "return_at_target": -90.3,
           "max_loss": -100,
           "leverage": 4.9,
           "daily_theta_pct": 0.529,
@@ -1230,8 +1230,8 @@
       "ticker": "IONQ",
       "current_price": 31.05,
       "signal": "HOLD",
-      "target_price": 37.25,
-      "recommendation": "$32.0 CALL exp 2028-01-21 \u2192 Target $37.25",
+      "target_price": 37.26,
+      "recommendation": "$32.0 CALL exp 2028-01-21 \u2192 Target $37.26",
       "options": [
         {
           "strike": 32.0,
@@ -1248,8 +1248,8 @@
           "moneyness": -3.1,
           "moneyness_label": "OTM",
           "break_even": 40.44,
-          "target_price": 37.25,
-          "return_at_target": -37.8,
+          "target_price": 37.26,
+          "return_at_target": -37.7,
           "max_loss": -100,
           "leverage": 1.7,
           "daily_theta_pct": 0.246,
@@ -1343,30 +1343,30 @@
       "options": [
         {
           "strike": 195.0,
-          "bid": 0,
-          "ask": 0,
-          "mid_price": 69.92,
+          "bid": 115.0,
+          "ask": 118.5,
+          "mid_price": 116.75,
           "last_price": 69.92,
           "volume": 1,
-          "open_interest": 0,
+          "open_interest": 4,
           "implied_volatility": 0.0,
           "delta": 0.8,
           "intrinsic": 181.0,
-          "extrinsic": -111.08,
+          "extrinsic": -64.25,
           "moneyness": 48.1,
           "moneyness_label": "ITM",
-          "break_even": 264.92,
+          "break_even": 311.75,
           "target_price": 426.07,
-          "return_at_target": 230.5,
+          "return_at_target": 97.9,
           "max_loss": -100,
-          "leverage": 4.3,
-          "daily_theta_pct": -0.565,
+          "leverage": 2.6,
+          "daily_theta_pct": -0.196,
           "liquidity_score": 0.1,
-          "risk_reward": 2.3,
+          "risk_reward": 0.98,
           "expiry": "2027-09-17",
           "days_to_expiry": 281,
           "option_type": "CALL",
-          "score": 80
+          "score": 44.5
         }
       ]
     },
@@ -1410,8 +1410,8 @@
       "ticker": "PLTR",
       "current_price": 184.42,
       "signal": "HOLD",
-      "target_price": 202.75,
-      "recommendation": "$180.0 CALL exp 2027-06-17 \u2192 Target $202.75",
+      "target_price": 202.76,
+      "recommendation": "$180.0 CALL exp 2027-06-17 \u2192 Target $202.76",
       "options": [
         {
           "strike": 180.0,
@@ -1428,7 +1428,7 @@
           "moneyness": 2.4,
           "moneyness_label": "ITM",
           "break_even": 213.68,
-          "target_price": 202.75,
+          "target_price": 202.76,
           "return_at_target": -32.4,
           "max_loss": -100,
           "leverage": 3.0,
@@ -2202,8 +2202,8 @@
       "ticker": "LEU",
       "current_price": 76.99,
       "signal": "HOLD",
-      "target_price": 92.17,
-      "recommendation": "$75.0 CALL exp 2027-12-17 \u2192 Target $92.17",
+      "target_price": 92.25,
+      "recommendation": "$75.0 CALL exp 2027-12-17 \u2192 Target $92.25",
       "options": [
         {
           "strike": 75.0,
@@ -2220,8 +2220,8 @@
           "moneyness": 2.6,
           "moneyness_label": "ITM",
           "break_even": 104.05,
-          "target_price": 92.17,
-          "return_at_target": -40.9,
+          "target_price": 92.25,
+          "return_at_target": -40.6,
           "max_loss": -100,
           "leverage": 1.5,
           "daily_theta_pct": 0.25,
