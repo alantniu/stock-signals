@@ -40,7 +40,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T21:26:05.103735"
+      "timestamp": "2027-01-01T22:49:58.744157"
     },
     {
       "ticker": "AMZN",
@@ -70,7 +70,7 @@
         "volume": -0.1,
         "stochastic": -0.5
       },
-      "timestamp": "2027-01-01T21:26:05.230869"
+      "timestamp": "2027-01-01T22:49:59.036162"
     },
     {
       "ticker": "ANET",
@@ -100,7 +100,7 @@
         "volume": -0.1,
         "stochastic": -0.5
       },
-      "timestamp": "2027-01-01T21:26:05.352390"
+      "timestamp": "2027-01-01T22:49:59.283285"
     },
     {
       "ticker": "GOOG",
@@ -130,7 +130,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T21:26:05.488548"
+      "timestamp": "2027-01-01T22:49:59.581006"
     },
     {
       "ticker": "GOOGL",
@@ -160,7 +160,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T21:26:05.633452"
+      "timestamp": "2027-01-01T22:49:59.853510"
     },
     {
       "ticker": "IONQ",
@@ -190,7 +190,7 @@
         "volume": 0.3,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T21:26:05.797387"
+      "timestamp": "2027-01-01T22:50:00.099145"
     },
     {
       "ticker": "META",
@@ -220,7 +220,7 @@
         "volume": 0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T21:26:05.929765"
+      "timestamp": "2027-01-01T22:50:00.352729"
     },
     {
       "ticker": "MU",
@@ -250,7 +250,7 @@
         "volume": -0.1,
         "stochastic": 0.5
       },
-      "timestamp": "2027-01-01T21:26:06.150143"
+      "timestamp": "2027-01-01T22:50:00.638827"
     },
     {
       "ticker": "NET",
@@ -280,7 +280,7 @@
         "volume": -0.1,
         "stochastic": -0.5
       },
-      "timestamp": "2027-01-01T21:26:06.285993"
+      "timestamp": "2027-01-01T22:50:00.916058"
     },
     {
       "ticker": "NVDA",
@@ -310,7 +310,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T21:26:06.434421"
+      "timestamp": "2027-01-01T22:50:01.204391"
     },
     {
       "ticker": "PLTR",
@@ -340,7 +340,7 @@
         "volume": -0.1,
         "stochastic": -0.5
       },
-      "timestamp": "2027-01-01T21:26:06.601412"
+      "timestamp": "2027-01-01T22:50:01.477782"
     },
     {
       "ticker": "RGTI",
@@ -370,7 +370,7 @@
         "volume": -0.1,
         "stochastic": 0.5
       },
-      "timestamp": "2027-01-01T21:26:06.743133"
+      "timestamp": "2027-01-01T22:50:01.884974"
     },
     {
       "ticker": "SMCI",
@@ -400,7 +400,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T21:26:06.935374"
+      "timestamp": "2027-01-01T22:50:02.208602"
     },
     {
       "ticker": "SNOW",
@@ -430,7 +430,7 @@
         "volume": -0.1,
         "stochastic": -0.5
       },
-      "timestamp": "2027-01-01T21:26:07.077565"
+      "timestamp": "2027-01-01T22:50:02.465671"
     },
     {
       "ticker": "STX",
@@ -460,7 +460,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T21:26:07.247807"
+      "timestamp": "2027-01-01T22:50:02.817230"
     },
     {
       "ticker": "SYM",
@@ -490,7 +490,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T21:26:07.376525"
+      "timestamp": "2027-01-01T22:50:03.068667"
     },
     {
       "ticker": "TSLA",
@@ -520,7 +520,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T21:26:07.520044"
+      "timestamp": "2027-01-01T22:50:03.353261"
     },
     {
       "ticker": "WDC",
@@ -550,7 +550,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T21:26:07.710405"
+      "timestamp": "2027-01-01T22:50:03.656423"
     },
     {
       "ticker": "COIN",
@@ -580,7 +580,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T21:26:07.850232"
+      "timestamp": "2027-01-01T22:50:04.019122"
     },
     {
       "ticker": "HOOD",
@@ -610,7 +610,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T21:26:07.981994"
+      "timestamp": "2027-01-01T22:50:06.019457"
     },
     {
       "ticker": "ISRG",
@@ -640,7 +640,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T21:26:08.113856"
+      "timestamp": "2027-01-01T22:50:06.310007"
     },
     {
       "ticker": "SOFI",
@@ -670,7 +670,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T21:26:08.238027"
+      "timestamp": "2027-01-01T22:50:06.583732"
     },
     {
       "ticker": "BEAM",
@@ -700,7 +700,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T21:26:08.374906"
+      "timestamp": "2027-01-01T22:50:06.924428"
     },
     {
       "ticker": "CRSP",
@@ -730,7 +730,7 @@
         "volume": -0.1,
         "stochastic": 0.5
       },
-      "timestamp": "2027-01-01T21:26:08.505342"
+      "timestamp": "2027-01-01T22:50:07.168525"
     },
     {
       "ticker": "DNA",
@@ -760,7 +760,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T21:26:08.659281"
+      "timestamp": "2027-01-01T22:50:07.461136"
     },
     {
       "ticker": "RXRX",
@@ -790,7 +790,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T21:26:08.791035"
+      "timestamp": "2027-01-01T22:50:07.746173"
     },
     {
       "ticker": "ASTS",
@@ -820,7 +820,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T21:26:08.944053"
+      "timestamp": "2027-01-01T22:50:07.992204"
     },
     {
       "ticker": "RKLB",
@@ -850,7 +850,7 @@
         "volume": -0.1,
         "stochastic": 0.5
       },
-      "timestamp": "2027-01-01T21:26:09.201747"
+      "timestamp": "2027-01-01T22:50:08.465687"
     },
     {
       "ticker": "ENPH",
@@ -880,7 +880,7 @@
         "volume": 0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T21:26:09.370496"
+      "timestamp": "2027-01-01T22:50:08.732301"
     },
     {
       "ticker": "FSLR",
@@ -910,7 +910,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T21:26:09.530404"
+      "timestamp": "2027-01-01T22:50:08.993465"
     },
     {
       "ticker": "QS",
@@ -940,7 +940,7 @@
         "volume": 0.1,
         "stochastic": 0.5
       },
-      "timestamp": "2027-01-01T21:26:09.660406"
+      "timestamp": "2027-01-01T22:50:09.249957"
     },
     {
       "ticker": "LEU",
@@ -970,7 +970,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T21:26:09.830046"
+      "timestamp": "2027-01-01T22:50:09.541817"
     }
   ],
   "summary": {
@@ -1013,7 +1013,7 @@
     "sell": [],
     "strong_sell": []
   },
-  "generated_at": "2027-01-01T21:26:04.985789",
+  "generated_at": "2027-01-01T22:49:58.457446",
   "options": [
     {
       "ticker": "AMD",
