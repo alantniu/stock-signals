@@ -40,7 +40,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T22:49:58.744157"
+      "timestamp": "2027-01-02T01:08:46.729511"
     },
     {
       "ticker": "AMZN",
@@ -70,7 +70,7 @@
         "volume": -0.1,
         "stochastic": -0.5
       },
-      "timestamp": "2027-01-01T22:49:59.036162"
+      "timestamp": "2027-01-02T01:08:46.846531"
     },
     {
       "ticker": "ANET",
@@ -100,7 +100,7 @@
         "volume": -0.1,
         "stochastic": -0.5
       },
-      "timestamp": "2027-01-01T22:49:59.283285"
+      "timestamp": "2027-01-02T01:08:47.034486"
     },
     {
       "ticker": "GOOG",
@@ -130,7 +130,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T22:49:59.581006"
+      "timestamp": "2027-01-02T01:08:47.155772"
     },
     {
       "ticker": "GOOGL",
@@ -160,7 +160,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T22:49:59.853510"
+      "timestamp": "2027-01-02T01:08:47.303298"
     },
     {
       "ticker": "IONQ",
@@ -190,7 +190,7 @@
         "volume": 0.3,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T22:50:00.099145"
+      "timestamp": "2027-01-02T01:08:47.436851"
     },
     {
       "ticker": "META",
@@ -220,7 +220,7 @@
         "volume": 0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T22:50:00.352729"
+      "timestamp": "2027-01-02T01:08:47.646186"
     },
     {
       "ticker": "MU",
@@ -250,7 +250,7 @@
         "volume": -0.1,
         "stochastic": 0.5
       },
-      "timestamp": "2027-01-01T22:50:00.638827"
+      "timestamp": "2027-01-02T01:08:47.806518"
     },
     {
       "ticker": "NET",
@@ -280,7 +280,7 @@
         "volume": -0.1,
         "stochastic": -0.5
       },
-      "timestamp": "2027-01-01T22:50:00.916058"
+      "timestamp": "2027-01-02T01:08:47.914170"
     },
     {
       "ticker": "NVDA",
@@ -310,7 +310,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T22:50:01.204391"
+      "timestamp": "2027-01-02T01:08:48.078367"
     },
     {
       "ticker": "PLTR",
@@ -340,7 +340,7 @@
         "volume": -0.1,
         "stochastic": -0.5
       },
-      "timestamp": "2027-01-01T22:50:01.477782"
+      "timestamp": "2027-01-02T01:08:48.189190"
     },
     {
       "ticker": "RGTI",
@@ -370,7 +370,7 @@
         "volume": -0.1,
         "stochastic": 0.5
       },
-      "timestamp": "2027-01-01T22:50:01.884974"
+      "timestamp": "2027-01-02T01:08:48.305642"
     },
     {
       "ticker": "SMCI",
@@ -400,7 +400,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T22:50:02.208602"
+      "timestamp": "2027-01-02T01:08:48.441925"
     },
     {
       "ticker": "SNOW",
@@ -430,7 +430,7 @@
         "volume": -0.1,
         "stochastic": -0.5
       },
-      "timestamp": "2027-01-01T22:50:02.465671"
+      "timestamp": "2027-01-02T01:08:48.554153"
     },
     {
       "ticker": "STX",
@@ -460,7 +460,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T22:50:02.817230"
+      "timestamp": "2027-01-02T01:08:48.702084"
     },
     {
       "ticker": "SYM",
@@ -490,7 +490,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T22:50:03.068667"
+      "timestamp": "2027-01-02T01:08:48.857894"
     },
     {
       "ticker": "TSLA",
@@ -520,7 +520,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T22:50:03.353261"
+      "timestamp": "2027-01-02T01:08:48.973619"
     },
     {
       "ticker": "WDC",
@@ -550,7 +550,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T22:50:03.656423"
+      "timestamp": "2027-01-02T01:08:49.102682"
     },
     {
       "ticker": "COIN",
@@ -580,7 +580,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T22:50:04.019122"
+      "timestamp": "2027-01-02T01:08:49.217420"
     },
     {
       "ticker": "HOOD",
@@ -610,7 +610,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T22:50:06.019457"
+      "timestamp": "2027-01-02T01:08:49.332156"
     },
     {
       "ticker": "ISRG",
@@ -640,7 +640,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T22:50:06.310007"
+      "timestamp": "2027-01-02T01:08:49.444260"
     },
     {
       "ticker": "SOFI",
@@ -670,7 +670,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T22:50:06.583732"
+      "timestamp": "2027-01-02T01:08:49.551029"
     },
     {
       "ticker": "BEAM",
@@ -700,7 +700,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T22:50:06.924428"
+      "timestamp": "2027-01-02T01:08:49.672127"
     },
     {
       "ticker": "CRSP",
@@ -730,7 +730,7 @@
         "volume": -0.1,
         "stochastic": 0.5
       },
-      "timestamp": "2027-01-01T22:50:07.168525"
+      "timestamp": "2027-01-02T01:08:49.787713"
     },
     {
       "ticker": "DNA",
@@ -760,7 +760,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T22:50:07.461136"
+      "timestamp": "2027-01-02T01:08:49.917918"
     },
     {
       "ticker": "RXRX",
@@ -790,7 +790,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T22:50:07.746173"
+      "timestamp": "2027-01-02T01:08:50.047285"
     },
     {
       "ticker": "ASTS",
@@ -820,7 +820,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T22:50:07.992204"
+      "timestamp": "2027-01-02T01:08:50.161174"
     },
     {
       "ticker": "RKLB",
@@ -850,7 +850,7 @@
         "volume": -0.1,
         "stochastic": 0.5
       },
-      "timestamp": "2027-01-01T22:50:08.465687"
+      "timestamp": "2027-01-02T01:08:50.412505"
     },
     {
       "ticker": "ENPH",
@@ -880,7 +880,7 @@
         "volume": 0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T22:50:08.732301"
+      "timestamp": "2027-01-02T01:08:50.518648"
     },
     {
       "ticker": "FSLR",
@@ -910,7 +910,7 @@
         "volume": -0.1,
         "stochastic": -0.2
       },
-      "timestamp": "2027-01-01T22:50:08.993465"
+      "timestamp": "2027-01-02T01:08:50.635135"
     },
     {
       "ticker": "QS",
@@ -940,7 +940,7 @@
         "volume": 0.1,
         "stochastic": 0.5
       },
-      "timestamp": "2027-01-01T22:50:09.249957"
+      "timestamp": "2027-01-02T01:08:50.749207"
     },
     {
       "ticker": "LEU",
@@ -970,7 +970,7 @@
         "volume": -0.1,
         "stochastic": 0.0
       },
-      "timestamp": "2027-01-01T22:50:09.541817"
+      "timestamp": "2027-01-02T01:08:50.907366"
     }
   ],
   "summary": {
@@ -1013,7 +1013,7 @@
     "sell": [],
     "strong_sell": []
   },
-  "generated_at": "2027-01-01T22:49:58.457446",
+  "generated_at": "2027-01-02T01:08:46.590979",
   "options": [
     {
       "ticker": "AMD",
@@ -1041,11 +1041,11 @@
           "return_at_target": 222.6,
           "max_loss": -100,
           "leverage": 2.7,
-          "daily_theta_pct": -0.484,
+          "daily_theta_pct": -0.485,
           "liquidity_score": 0.1,
           "risk_reward": 2.23,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 70
         }
@@ -1066,7 +1066,7 @@
           "last_price": 48.79,
           "volume": 4,
           "open_interest": 6453,
-          "implied_volatility": 44.1,
+          "implied_volatility": 44.2,
           "delta": 0.55,
           "intrinsic": 10.02,
           "extrinsic": 40.01,
@@ -1077,11 +1077,11 @@
           "return_at_target": -58.5,
           "max_loss": -100,
           "leverage": 3.0,
-          "daily_theta_pct": 0.229,
+          "daily_theta_pct": 0.23,
           "liquidity_score": 64.9,
           "risk_reward": 0,
           "expiry": "2027-12-17",
-          "days_to_expiry": 349,
+          "days_to_expiry": 348,
           "option_type": "CALL",
           "score": 43
         }
@@ -1113,11 +1113,11 @@
           "return_at_target": 82.7,
           "max_loss": -100,
           "leverage": 2.2,
-          "daily_theta_pct": -0.237,
+          "daily_theta_pct": -0.238,
           "liquidity_score": 3.3,
           "risk_reward": 0.83,
           "expiry": "2027-09-17",
-          "days_to_expiry": 258,
+          "days_to_expiry": 257,
           "option_type": "CALL",
           "score": 35.7
         }
@@ -1149,11 +1149,11 @@
           "return_at_target": -100.0,
           "max_loss": -100,
           "leverage": 3.2,
-          "daily_theta_pct": 0.26,
+          "daily_theta_pct": 0.261,
           "liquidity_score": 100,
           "risk_reward": 0,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 43
         }
@@ -1174,7 +1174,7 @@
           "last_price": 32.0,
           "volume": 38,
           "open_interest": 6567,
-          "implied_volatility": 42.4,
+          "implied_volatility": 42.5,
           "delta": 0.45,
           "intrinsic": 0,
           "extrinsic": 31.97,
@@ -1185,11 +1185,11 @@
           "return_at_target": -100.0,
           "max_loss": -100,
           "leverage": 4.0,
-          "daily_theta_pct": 0.388,
+          "daily_theta_pct": 0.389,
           "liquidity_score": 69.5,
           "risk_reward": 0,
           "expiry": "2027-09-17",
-          "days_to_expiry": 258,
+          "days_to_expiry": 257,
           "option_type": "CALL",
           "score": 43
         }
@@ -1221,11 +1221,11 @@
           "return_at_target": -28.8,
           "max_loss": -100,
           "leverage": 2.1,
-          "daily_theta_pct": 0.245,
+          "daily_theta_pct": 0.246,
           "liquidity_score": 0.4,
           "risk_reward": 0,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 35
         }
@@ -1246,7 +1246,7 @@
           "last_price": 127.28,
           "volume": 14,
           "open_interest": 4279,
-          "implied_volatility": 48.2,
+          "implied_volatility": 48.3,
           "delta": 0.55,
           "intrinsic": 3.13,
           "extrinsic": 127.2,
@@ -1261,7 +1261,7 @@
           "liquidity_score": 44.2,
           "risk_reward": 0,
           "expiry": "2027-12-17",
-          "days_to_expiry": 349,
+          "days_to_expiry": 348,
           "option_type": "CALL",
           "score": 41
         }
@@ -1293,11 +1293,11 @@
           "return_at_target": 316.0,
           "max_loss": -100,
           "leverage": 3.2,
-          "daily_theta_pct": -0.68,
+          "daily_theta_pct": -0.682,
           "liquidity_score": 0.1,
           "risk_reward": 3.16,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 75
         }
@@ -1329,11 +1329,11 @@
           "return_at_target": 234.4,
           "max_loss": -100,
           "leverage": 3.7,
-          "daily_theta_pct": -0.725,
+          "daily_theta_pct": -0.728,
           "liquidity_score": 0.1,
           "risk_reward": 2.34,
           "expiry": "2027-09-17",
-          "days_to_expiry": 258,
+          "days_to_expiry": 257,
           "option_type": "CALL",
           "score": 70
         }
@@ -1354,7 +1354,7 @@
           "last_price": 19.1,
           "volume": 186,
           "open_interest": 3284,
-          "implied_volatility": 51.8,
+          "implied_volatility": 51.9,
           "delta": 0.45,
           "intrinsic": 0,
           "extrinsic": 19.48,
@@ -1365,11 +1365,11 @@
           "return_at_target": -89.5,
           "max_loss": -100,
           "leverage": 3.1,
-          "daily_theta_pct": 0.388,
+          "daily_theta_pct": 0.389,
           "liquidity_score": 51.4,
           "risk_reward": 0,
           "expiry": "2027-09-17",
-          "days_to_expiry": 258,
+          "days_to_expiry": 257,
           "option_type": "CALL",
           "score": 36
         }
@@ -1390,7 +1390,7 @@
           "last_price": 55.0,
           "volume": 40,
           "open_interest": 11438,
-          "implied_volatility": 61.4,
+          "implied_volatility": 61.5,
           "delta": 0.55,
           "intrinsic": 10.54,
           "extrinsic": 43.51,
@@ -1405,7 +1405,7 @@
           "liquidity_score": 100,
           "risk_reward": 0,
           "expiry": "2027-12-17",
-          "days_to_expiry": 349,
+          "days_to_expiry": 348,
           "option_type": "CALL",
           "score": 36
         }
@@ -1426,7 +1426,7 @@
           "last_price": 3.7,
           "volume": 65,
           "open_interest": 3497,
-          "implied_volatility": 94.2,
+          "implied_volatility": 94.3,
           "delta": 0.45,
           "intrinsic": 0,
           "extrinsic": 3.65,
@@ -1437,11 +1437,11 @@
           "return_at_target": -47.9,
           "max_loss": -100,
           "leverage": 1.2,
-          "daily_theta_pct": 0.26,
+          "daily_theta_pct": 0.261,
           "liquidity_score": 41.5,
           "risk_reward": 0,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 33
         }
@@ -1462,7 +1462,7 @@
           "last_price": 8.15,
           "volume": 225,
           "open_interest": 1079,
-          "implied_volatility": 81.3,
+          "implied_volatility": 81.4,
           "delta": 0.55,
           "intrinsic": 0.65,
           "extrinsic": 7.53,
@@ -1473,11 +1473,11 @@
           "return_at_target": -61.1,
           "max_loss": -100,
           "leverage": 1.7,
-          "daily_theta_pct": 0.264,
+          "daily_theta_pct": 0.265,
           "liquidity_score": 33.3,
           "risk_reward": 0,
           "expiry": "2027-12-17",
-          "days_to_expiry": 349,
+          "days_to_expiry": 348,
           "option_type": "CALL",
           "score": 33
         }
@@ -1498,7 +1498,7 @@
           "last_price": 80.2,
           "volume": 5,
           "open_interest": 2097,
-          "implied_volatility": 62.5,
+          "implied_volatility": 62.6,
           "delta": 0.55,
           "intrinsic": 2.8,
           "extrinsic": 77.12,
@@ -1509,11 +1509,11 @@
           "return_at_target": -69.3,
           "max_loss": -100,
           "leverage": 2.2,
-          "daily_theta_pct": 0.251,
+          "daily_theta_pct": 0.252,
           "liquidity_score": 21.5,
           "risk_reward": 0,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 34
         }
@@ -1549,7 +1549,7 @@
           "liquidity_score": 0.2,
           "risk_reward": 0.53,
           "expiry": "2027-09-17",
-          "days_to_expiry": 258,
+          "days_to_expiry": 257,
           "option_type": "CALL",
           "score": 38.4
         }
@@ -1570,7 +1570,7 @@
           "last_price": 9.25,
           "volume": 5,
           "open_interest": 199,
-          "implied_volatility": 76.9,
+          "implied_volatility": 77.0,
           "delta": 0.55,
           "intrinsic": 0.72,
           "extrinsic": 8.98,
@@ -1581,11 +1581,11 @@
           "return_at_target": -60.0,
           "max_loss": -100,
           "leverage": 1.7,
-          "daily_theta_pct": 0.241,
+          "daily_theta_pct": 0.242,
           "liquidity_score": 2.5,
           "risk_reward": 0,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 30
         }
@@ -1606,7 +1606,7 @@
           "last_price": 72.0,
           "volume": 413,
           "open_interest": 915,
-          "implied_volatility": 50.9,
+          "implied_volatility": 51.0,
           "delta": 0.55,
           "intrinsic": 9.99,
           "extrinsic": 60.66,
@@ -1617,11 +1617,11 @@
           "return_at_target": -50.1,
           "max_loss": -100,
           "leverage": 3.0,
-          "daily_theta_pct": 0.333,
+          "daily_theta_pct": 0.334,
           "liquidity_score": 50.4,
           "risk_reward": 0,
           "expiry": "2027-09-17",
-          "days_to_expiry": 258,
+          "days_to_expiry": 257,
           "option_type": "CALL",
           "score": 36
         }
@@ -1657,7 +1657,7 @@
           "liquidity_score": 0.3,
           "risk_reward": 0.6,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 34.9
         }
@@ -1678,7 +1678,7 @@
           "last_price": 29.27,
           "volume": 12,
           "open_interest": 567,
-          "implied_volatility": 79.0,
+          "implied_volatility": 79.1,
           "delta": 0.45,
           "intrinsic": 0,
           "extrinsic": 27.98,
@@ -1689,11 +1689,11 @@
           "return_at_target": -84.0,
           "max_loss": -100,
           "leverage": 1.5,
-          "daily_theta_pct": 0.26,
+          "daily_theta_pct": 0.261,
           "liquidity_score": 6.9,
           "risk_reward": 0,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 31
         }
@@ -1714,7 +1714,7 @@
           "last_price": 17.4,
           "volume": 174,
           "open_interest": 5283,
-          "implied_volatility": 68.6,
+          "implied_volatility": 68.7,
           "delta": 0.45,
           "intrinsic": 0,
           "extrinsic": 17.55,
@@ -1725,11 +1725,11 @@
           "return_at_target": -91.8,
           "max_loss": -100,
           "leverage": 1.8,
-          "daily_theta_pct": 0.26,
+          "daily_theta_pct": 0.261,
           "liquidity_score": 70.2,
           "risk_reward": 0,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 36
         }
@@ -1765,7 +1765,7 @@
           "liquidity_score": 0.0,
           "risk_reward": 0.53,
           "expiry": "2027-09-17",
-          "days_to_expiry": 258,
+          "days_to_expiry": 257,
           "option_type": "CALL",
           "score": 38.3
         }
@@ -1786,7 +1786,7 @@
           "last_price": 2.89,
           "volume": 152,
           "open_interest": 6719,
-          "implied_volatility": 63.5,
+          "implied_volatility": 63.6,
           "delta": 0.45,
           "intrinsic": 0,
           "extrinsic": 2.96,
@@ -1801,7 +1801,7 @@
           "liquidity_score": 82.4,
           "risk_reward": 0,
           "expiry": "2027-12-17",
-          "days_to_expiry": 349,
+          "days_to_expiry": 348,
           "option_type": "CALL",
           "score": 36
         }
@@ -1822,7 +1822,7 @@
           "last_price": 8.0,
           "volume": 6,
           "open_interest": 105,
-          "implied_volatility": 76.4,
+          "implied_volatility": 76.5,
           "delta": 0.45,
           "intrinsic": 0,
           "extrinsic": 7.9,
@@ -1833,11 +1833,11 @@
           "return_at_target": -74.8,
           "max_loss": -100,
           "leverage": 1.5,
-          "daily_theta_pct": 0.26,
+          "daily_theta_pct": 0.261,
           "liquidity_score": 1.6,
           "risk_reward": 0,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 30
         }
@@ -1858,7 +1858,7 @@
           "last_price": 9.35,
           "volume": 6,
           "open_interest": 618,
-          "implied_volatility": 64.4,
+          "implied_volatility": 64.5,
           "delta": 0.45,
           "intrinsic": 0,
           "extrinsic": 9.85,
@@ -1869,11 +1869,11 @@
           "return_at_target": -75.0,
           "max_loss": -100,
           "leverage": 1.8,
-          "daily_theta_pct": 0.26,
+          "daily_theta_pct": 0.261,
           "liquidity_score": 6.8,
           "risk_reward": 0,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 32
         }
@@ -1894,7 +1894,7 @@
           "last_price": 2.3,
           "volume": 1,
           "open_interest": 8,
-          "implied_volatility": 104.9,
+          "implied_volatility": 105.2,
           "delta": 0.45,
           "intrinsic": 0,
           "extrinsic": 2.1,
@@ -1905,11 +1905,11 @@
           "return_at_target": -62.4,
           "max_loss": -100,
           "leverage": 1.4,
-          "daily_theta_pct": 0.435,
+          "daily_theta_pct": 0.437,
           "liquidity_score": 0.2,
           "risk_reward": 0,
           "expiry": "2027-08-20",
-          "days_to_expiry": 230,
+          "days_to_expiry": 229,
           "option_type": "CALL",
           "score": 25
         }
@@ -1941,11 +1941,11 @@
           "return_at_target": -71.6,
           "max_loss": -100,
           "leverage": 1.4,
-          "daily_theta_pct": 0.26,
+          "daily_theta_pct": 0.261,
           "liquidity_score": 100,
           "risk_reward": 0,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 35
         }
@@ -1966,7 +1966,7 @@
           "last_price": 10.0,
           "volume": 41,
           "open_interest": 2332,
-          "implied_volatility": 108.6,
+          "implied_volatility": 108.8,
           "delta": 0.45,
           "intrinsic": 0,
           "extrinsic": 10.03,
@@ -1981,7 +1981,7 @@
           "liquidity_score": 27.4,
           "risk_reward": 0,
           "expiry": "2027-12-17",
-          "days_to_expiry": 349,
+          "days_to_expiry": 348,
           "option_type": "CALL",
           "score": 33
         }
@@ -2002,7 +2002,7 @@
           "last_price": 17.3,
           "volume": 94,
           "open_interest": 5470,
-          "implied_volatility": 81.1,
+          "implied_volatility": 81.2,
           "delta": 0.55,
           "intrinsic": 1.95,
           "extrinsic": 15.52,
@@ -2013,11 +2013,11 @@
           "return_at_target": -46.3,
           "max_loss": -100,
           "leverage": 1.6,
-          "daily_theta_pct": 0.231,
+          "daily_theta_pct": 0.232,
           "liquidity_score": 64.1,
           "risk_reward": 0,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 35
         }
@@ -2038,7 +2038,7 @@
           "last_price": 6.21,
           "volume": 2,
           "open_interest": 528,
-          "implied_volatility": 77.8,
+          "implied_volatility": 77.9,
           "delta": 0.45,
           "intrinsic": 0,
           "extrinsic": 6.3,
@@ -2049,11 +2049,11 @@
           "return_at_target": -84.3,
           "max_loss": -100,
           "leverage": 1.5,
-          "daily_theta_pct": 0.26,
+          "daily_theta_pct": 0.261,
           "liquidity_score": 5.5,
           "risk_reward": 0,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 31
         }
@@ -2074,7 +2074,7 @@
           "last_price": 30.41,
           "volume": 22,
           "open_interest": 590,
-          "implied_volatility": 60.9,
+          "implied_volatility": 61.0,
           "delta": 0.45,
           "intrinsic": 0,
           "extrinsic": 31.6,
@@ -2085,11 +2085,11 @@
           "return_at_target": -100.0,
           "max_loss": -100,
           "leverage": 2.1,
-          "daily_theta_pct": 0.26,
+          "daily_theta_pct": 0.261,
           "liquidity_score": 8.1,
           "risk_reward": 0,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 32
         }
@@ -2121,11 +2121,11 @@
           "return_at_target": -100.0,
           "max_loss": -100,
           "leverage": 5.6,
-          "daily_theta_pct": 0.26,
+          "daily_theta_pct": 0.261,
           "liquidity_score": 20.1,
           "risk_reward": 0,
           "expiry": "2028-01-21",
-          "days_to_expiry": 384,
+          "days_to_expiry": 383,
           "option_type": "CALL",
           "score": 28
         }
@@ -2146,7 +2146,7 @@
           "last_price": 30.5,
           "volume": 1,
           "open_interest": 10,
-          "implied_volatility": 92.8,
+          "implied_volatility": 92.9,
           "delta": 0.55,
           "intrinsic": 0.8,
           "extrinsic": 26.05,
@@ -2157,11 +2157,11 @@
           "return_at_target": -62.2,
           "max_loss": -100,
           "leverage": 1.6,
-          "daily_theta_pct": 0.278,
+          "daily_theta_pct": 0.279,
           "liquidity_score": 0.2,
           "risk_reward": 0,
           "expiry": "2027-12-17",
-          "days_to_expiry": 349,
+          "days_to_expiry": 348,
           "option_type": "CALL",
           "score": 30
         }
